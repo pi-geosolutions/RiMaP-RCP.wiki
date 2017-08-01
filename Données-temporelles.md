@@ -6,3 +6,4 @@ cf. [WMS-Time dans la doc Geoserver](http://docs.geoserver.org/latest/en/user/se
 On publie la couche de la même façon qu'une couche carto classique. La dimension temporelle est détectée automatiquement.
 
 
+
